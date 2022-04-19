@@ -30,3 +30,5 @@ Finally, the TikTok account also proved rather successful as it was used to post
 
 ## Additional Insights
 Thanks to the team's social media effort, the top search result for "Marple Tilt" on Google leads to our Twitter account.
+
+![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/MarpleSearch.png)
