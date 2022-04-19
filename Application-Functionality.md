@@ -2,7 +2,7 @@
 
 The application comes in the form of a 64x64 pixel painting widget and a series of buttons that can manipulate properties of the painting.
 
-###Placing Game elements
+### Placing Game elements
 
 The button labeled "Wall" allows a user to use the brush to draw walls onto the map. By default, the application back end considers any non-white pixel to be a wall unless directly specified.
 
@@ -18,7 +18,7 @@ The eraser button will allow users to use the brush to erase walls and elements.
 
 The "Clear Map" button will entirely clear the map. Any non-wall elements are also removed from storage in the application back-end. 
 
-###Brush Manipulation
+### Brush Manipulation
 
 The "Change Colour" button will open a dialog box that allows the user to select any colour. This is then reflected in the colour of the brush (the wall button will change to this colour too as a convenient reminder of the current brush colour for the user). The button does nothing when the eraser is selected. 
 
@@ -26,7 +26,7 @@ The four buttons associated with the label "Brush Size" will allow a user to cha
 
 The four buttons associated with the label "Marple Size" will allow a user to set the size of the marple. Options are a single pixel, 2x2 pixels, 3x3 pixels, and 4x4 pixels. The size of the marple dictates the size of the hole, start and end elements. Changing this will force a reset of all non-wall elements, and remove them from storage and visual representation on the map. This is necessary for consistency, as all elements need to match the marple size. The option to change the marple size is still available as a feature.  
 
-###Other
+### Other
 
 The button labeled "border" will draw a wall border around the boundary of the 64x64 grid. The thickness of this border is determined by the current brush size (1 pixel, 2 pixels, 3 pixels, 4 pixels). The border will also be drawn based on the brush colour.
 
