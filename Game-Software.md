@@ -12,3 +12,5 @@ Multiple external libraries are used in the implementation:
 * API for the RGB Matrix: https://github.com/hzeller/rpi-rgb-led-matrix
 * API for the MPU6050 Gyroscope: https://github.com/alex-mous/MPU6050-C-CPP-Library-for-Raspberry-Pi
 * GraphicsMagick++: Library for displaying images on the RGB Matrix.
+
+The final software was implemented using a polymorphic finite state machine. 
