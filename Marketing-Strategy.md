@@ -18,7 +18,12 @@ Of the 3 main social media platforms, the twitter account received the least ext
 ![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/MarpleTiltTwitterViews.png)
 ## Instagram
 The Instagram account was much more successful compared to the Twitter account as it managed to gain 100 followers. The account also featured content for all three phases, making use of both traditional posts as well as Instagram's story feature which was used to show behind the scenes footage showing team members working on their individual parts of the project as shown here:
-https://www.instagram.com/stories/highlights/18215551873139370/ 
+https://www.instagram.com/stories/highlights/18215551873139370/ .
+
+Another added benefit of the Instagram account is it allowed the team to interact with followers and answer any questions they had, as depicted below:
+
+![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/followerInteraction.png)
+ 
 ## TikTok
-Finally, the TikTok account also proved rather successful as it was used to post videos to introduce the project and also show off the team's progress. The account managed to reach 11 followers but more importantly, managed to reach a large number of views, with the most popular video receiving 1799 views as demonstrated below:
+Finally, the TikTok account also proved rather successful as it was used to post videos to introduce the project and also show off the team's progress. The account managed to reach 11 followers but more importantly, managed to receive a large number of views, with the most popular video receiving 1799 views as demonstrated below:
 ![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/TikTokViews.png)
