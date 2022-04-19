@@ -22,7 +22,7 @@ https://www.instagram.com/stories/highlights/18215551873139370/ .
 
 Another added benefit of the Instagram account is it allowed the team to interact with followers and answer any questions they had, as depicted below:
 
-![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/followerInteraction.png)
+![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/resources/social-media/followerInteraction.png)
 
 Additionally, one of the Instagram posts was shared by a Raspberry Pi account, centred around community projects, with a sizeable following of 52.7k followers allowing our project to reach a wider audience:
 https://instagram.com/stories/marpletilt/2819995391373363176?utm_source=ig_story_item_share&igshid=MDJmNzVkMjY=
