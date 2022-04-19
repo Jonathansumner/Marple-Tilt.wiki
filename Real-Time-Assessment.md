@@ -39,15 +39,22 @@ Where:
 collision object.
 * TestMap is a basic gameplay environment with Walls, several Holes, a Marple and an Endzone - the physics of which are simulated.
 
-### Tolerances
+### Calculations
 
 | Measurement        | First Reaction (ms) | Loop - Clear (ms) | Loop - Menu (ms) | Loop - Play (ms) | Loop - TestMap (ms) |
 |--------------------|---------------------|-------------------|------------------|------------------|---------------------|
 | Range              | 0.889               | 2.717             | 2.123            | 1.647            | 0.77                |
+| Tolerance          | 0.4445              | 1.3585            | 1.0615           | 0.8235           | 0.385               |
 | Mean               | 0.8637              | 4.8734            | 12.0418          | 6.8808           | 9.125               |
 | Standard Deviation | 0.2926              | 0.93512           | 0.893824         | 0.539236         | 0.314534            |
+
+* Range is the lowest value subtracted from the highest.
+* Tolerance is half of the Range, as the potential +/- from the middle value.
+* Mean is calculated appropriately.
+* Standard Deviation is calculated appropriately.
 
 ### Analysis
 From the results above, pages that contain many objects that are actively checking for collisions, such as a map or populated main menu screen, take much longer to complete a loop from interrupt to end.
 
+The results from this experiment suggest that the performance of the system surpasses the human perception of time and human reaction time - providing no noticeable delay between the user interaction and the user experience.
 The MPU6050 accelerometer sample rate is 1kHz, with a maximum of one value sampled every millisecond.
