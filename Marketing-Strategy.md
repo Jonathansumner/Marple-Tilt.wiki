@@ -15,7 +15,7 @@ The promotional materials for the product will be made up of 3 distinct phases s
 ## Twitter
 Of the 3 main social media platforms, the twitter account received the least external attention managing to only acquire 8 followers. The account made posts for each of the planned phases, one to generate "hype", two to show progress and one displaying the finished article. However one of its posted videos did manage to amass 67 views as can be seen below:
 
-![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/MarpleTiltTwitterViews.png)
+![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/resources/social-media/MarpleTiltTwitterViews.png)
 ## Instagram
 The Instagram account was much more successful compared to the Twitter account as it managed to gain 100 followers. The account also featured content for all three phases, making use of both traditional posts as well as Instagram's story feature which was used to show behind the scenes footage showing team members working on their individual parts of the project as shown here:
 https://www.instagram.com/stories/highlights/18215551873139370/ .
