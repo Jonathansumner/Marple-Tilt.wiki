@@ -12,7 +12,7 @@ The button labeled "Marple-Start" will allow a user to place the start location 
 
 The button labeled "End-Goal" will allow a user to place the end goal location onto the map. When the marple reaches this location, the game is won. End locations are placed individually rather than drawn on with the brush. Placing an end element will store it's location on the back end so an identifier can be added to the output file which can let the main marple program know to render the end-goal.
 
-###Removing Game elements
+### Removing Game elements
 
 The eraser button will allow users to use the brush to erase walls and elements. The eraser will delete non-wall elements and remove them from back-end storage so issues aren't caused when processing the map file.
 
