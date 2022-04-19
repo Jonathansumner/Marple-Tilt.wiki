@@ -17,3 +17,5 @@ Boards of plywood were then cut down to the correct specification for each part 
 ## Wiring
 * In order to wire the MPU6050 please follow wiring guide for a typical I2c device, and connect the INT pin to `pin 13` of the Pi.
 * In order to wire the matrix, please follow the guide on https://github.com/hzeller/rpi-rgb-led-matrix/blob/master/wiring.md
+
+Assemble the above construction and affix the MPU in the correct orientation to the bottom of the matrix (The markings of axes are shown on the device).
