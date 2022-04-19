@@ -27,3 +27,6 @@ Another added benefit of the Instagram account is it allowed the team to interac
 ## TikTok
 Finally, the TikTok account also proved rather successful as it was used to post videos to introduce the project and also show off the team's progress. The account managed to reach 11 followers but more importantly, managed to receive a large number of views, with the most popular video receiving 1799 views as demonstrated below:
 ![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/TikTokViews.png)
+
+## Additional Insights
+Thanks to the team's social media effort, the top search result for "Marple Tilt" on Google leads to our Twitter account.
