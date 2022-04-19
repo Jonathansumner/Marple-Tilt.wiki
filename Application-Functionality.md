@@ -31,4 +31,4 @@ The four buttons associated with the label "Marple Size" will allow a user to se
 The button labeled "border" will draw a wall border around the boundary of the 64x64 grid. The thickness of this border is determined by the current brush size (1 pixel, 2 pixels, 3 pixels, 4 pixels). The border will also be drawn based on the brush colour.
 
 The button labeled "Save to file" will write the map to a .csv file under the "maps" folder in the build directory. The file is a comma seperated list with 64 rows, each row containing 64 cells. Each cell of the map represents 1 pixel of the map to be built by the main marple game. The cell contains a label to indicate which kind of element the pixel is, the colour of the pixel, and the size of the element if the pixel belongs to a hole or start location or end goal. 
-## Classes
+
