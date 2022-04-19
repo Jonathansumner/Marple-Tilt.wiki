@@ -4,6 +4,7 @@
 
 # About
 Developed by: Aidan Randtoul, Joey Sumner, Dominic Manini and Alasdair Russell.
+Doxygen: https://jonathansumner.github.io/Marple-Tilt/
 ## Motivation
 The Labyrinth marble game was released by US manufacturers BRIO in 1946 whereby players put a marble at the start point in a maze before turning control knobs to rotate the board and navigate a marble through a maze, whilst also avoiding holes that return the marble back to the start point. The game has proven popular with young children across numerous decades, however, it suffers from low replay value, as when the maze has been completed there is no new challenge and players are forced to replay the same experience over and over again.
 
