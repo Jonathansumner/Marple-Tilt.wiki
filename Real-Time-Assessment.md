@@ -17,12 +17,13 @@ The first metric recorded was the timeframe in which `pin 26` is high within the
 
 ## Results
 
+### Timings
 
 | Sample Number | First Reaction (ms) | Loop - Clear (ms) | Loop - Menu (ms) | Loop - Play (ms) | Loop - TestMap (ms) |
 |---------------|---------------------|-------------------|------------------|------------------|---------------------|
 | 1             | 0.579               | 6.119             | 13.163           | 7.157            | 8.742               |
 | 2             | 1.083               | 5.507             | 13.069           | 6.825            | 8.775               |
-| 3             | 1083                | 4.962             | 11.572           | 7.649            | 9.387               |
+| 3             | 1.083               | 4.962             | 11.572           | 7.649            | 9.387               |
 | 4             | 0.758               | 3.402             | 11.365           | 6.771            | 9.512               |
 | 5             | 0.574               | 4.377             | 11.04            | 6.002            | 9.209               |
 | 6             | 1.062               |                   |                  |                  |                     |
@@ -31,5 +32,22 @@ The first metric recorded was the timeframe in which `pin 26` is high within the
 | 9             | 1.04                |                   |                  |                  |                     |
 | 10            | 1.093               |                   |                  |                  |                     |
 
+Where: 
+* Clear is a clear screen not checking or simulating any collisions or physics objects.
+* Menu is the main menu screen populated by four collision buttons and a Marple as a selector - surrounded by a thin wall border.
+* Play is the initial menu screen directly after the logo splash screen, which is actively rendering and simulating a Marple and a singular play button 
+collision object.
+* TestMap is a basic gameplay environment with Walls, several Holes, a Marple and an Endzone - the physics of which are simulated.
 
+### Tolerances
 
+| Measurement        | First Reaction (ms) | Loop - Clear (ms) | Loop - Menu (ms) | Loop - Play (ms) | Loop - TestMap (ms) |
+|--------------------|---------------------|-------------------|------------------|------------------|---------------------|
+| Range              | 0.889               | 2.717             | 2.123            | 1.647            | 0.77                |
+| Mean               | 0.8637              | 4.8734            | 12.0418          | 6.8808           | 9.125               |
+| Standard Deviation | 0.2926              | 0.93512           | 0.893824         | 0.539236         | 0.314534            |
+
+### Analysis
+From the results above, pages that contain many objects that are actively checking for collisions, such as a map or populated main menu screen, take much longer to complete a loop from interrupt to end.
+
+The MPU6050 accelerometer sample rate is 1kHz, with a maximum of one value sampled every millisecond.
