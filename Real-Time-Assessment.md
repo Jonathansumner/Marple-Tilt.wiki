@@ -4,6 +4,7 @@ A page describing steps taken to assess the performance of the system in respons
 ## Methodology
 ### Setup
 * _keep in mind_ The MPU6050 accelerometer sample rate is 1kHz, with a maximum of one value sampled every millisecond.
+
 The testing was performed by measuring the time delays between certain events during runtime. These events were flagged through the manipulation of GPIO pins, using the PiGPIO library.
 When the `rt_test` boolean flag is set to true within the main.cpp file of `GameSystem` the output from GPIO pins `pin 13` and `pin 26` can be observed with an oscilloscope. 
 
