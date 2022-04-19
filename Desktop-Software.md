@@ -20,3 +20,5 @@ The development of this application can be traced through the following wiki pag
 
 [Saving Map Files](https://github.com/Jonathansumner/Marple-Tilt/wiki/Saving-Map-Files)
 
+## Operational Changes
+Over the development of the desktop application, a more elegant solution was tested that proved possible to implement. Instead of the main map represented as a grid of widget buttons, a painting widget was developed that could allow users to paint map elements directly onto the map they were designing. This is the better implementation for a number of reasons, it is a smoother user experience than clicking on individual buttons, and it is significantly easier to view overall mapp progress. The end result also gives users a more accurate view of what the map itself would look like when generated on the Marple Tilt board.
