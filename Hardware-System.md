@@ -13,3 +13,7 @@ Designs with dimensions were then created for each component of the board such a
 Boards of plywood were then cut down to the correct specification for each part and assembled, before the string was wrapped around each control rod and glued to the underside of the board for stability, resulting in the final product which successfully met the project specification:
 
 ![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/FinishedBoard.png)
+
+## Wiring
+* In order to wire the MPU6050 please follow wiring guide for a typical I2c device, and connect the INT pin to `pin 13` of the Pi.
+* In order to wire the matrix, please follow the guide on https://github.com/hzeller/rpi-rgb-led-matrix/blob/master/wiring.md
