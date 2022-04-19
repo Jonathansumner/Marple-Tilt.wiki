@@ -10,6 +10,6 @@ Designs with dimensions were then created for each component of the board such a
 
 ![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/OuterWallDesign_fixed.png)
 
-Boards of plywood were then cut down to the correct specification for each part and assembled, before the string was wrapped around each control rod and glued to the underside of the board for stability, resulting in the final product:
+Boards of plywood were then cut down to the correct specification for each part and assembled, before the string was wrapped around each control rod and glued to the underside of the board for stability, resulting in the final product which met the project specification:
 
 ![](https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/FinishedBoard.png)
