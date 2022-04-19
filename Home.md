@@ -1,7 +1,14 @@
-# Marple-Tilt Software Documentation 
-Developed by: Aidan Randtoul, Joey Sumner, Dominic Manini and Alasdair Russell.
+<p align="center">
+<img width="200" src="https://github.com/Jonathansumner/Marple-Tilt/blob/main/Icons/marple_logo_resized.jpg" alt="Material Bread logo">
+</p>
 
-Marple-Tilt is a revolutionary new take on the popular children's game Marble Tilt. The game features users guiding a marble through a maze by tilting the game surface to alter the direction of movement for the marble. The Marple-Tilt project digitizes this experience with new added features such as customizable maps, power-ups and enemy characters. The user will control a digital marble, known as the marple, and guide it through a maze of their creation to the finish.
+# About
+Developed by: Aidan Randtoul, Joey Sumner, Dominic Manini and Alasdair Russell.
+## Motivation
+The Labyrinth marble game was released by US manufacturers BRIO in 1946 whereby players put a marble at the start point in a maze before turning control knobs to rotate the board and navigate a marble through a maze, whilst also avoiding holes that return the marble back to the start point. The game has proven popular with young children across numerous decades, however, it suffers from low replay value, as when the maze has been completed there is no new challenge and players are forced to replay the same experience over and over again.
+
+## What is Marple Tilt
+Marple-Tilt is a revolutionary new take on the popular children's game Marble Tilt. The Marple-Tilt project digitizes this experience with new added features such as customizable maps. The user will control a digital marble, known as the marple, and guide it through a maze of their creation to the finish.
 
 The project is developed in C++ and features a desktop app for map creation and accompanying game board based around a raspberry pi device. This wiki is split into the following sections each of which is maintained by a separate member of the team:
 * [Desktop software](wiki/Desktop-Software): Alasdair Russell
