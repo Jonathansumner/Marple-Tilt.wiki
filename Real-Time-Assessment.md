@@ -3,6 +3,7 @@ A page describing steps taken to assess the performance of the system in respons
 
 ## Methodology
 ### Setup
+* _keep in mind_ The MPU6050 accelerometer sample rate is 1kHz, with a maximum of one value sampled every millisecond.
 The testing was performed by measuring the time delays between certain events during runtime. These events were flagged through the manipulation of GPIO pins, using the PiGPIO library.
 When the `rt_test` boolean flag is set to true within the main.cpp file of `GameSystem` the output from GPIO pins `pin 13` and `pin 26` can be observed with an oscilloscope. 
 
@@ -56,5 +57,6 @@ collision object.
 ### Analysis
 From the results above, pages that contain many objects that are actively checking for collisions, such as a map or populated main menu screen, take much longer to complete a loop from interrupt to end.
 
-The results from this experiment suggest that the performance of the system surpasses the human perception of time and human reaction time - providing no noticeable delay between the user interaction and the user experience.
-The MPU6050 accelerometer sample rate is 1kHz, with a maximum of one value sampled every millisecond.
+The results from this experiment suggest that the performance of the system meets or surpasses the human perception time of 13-80ms [1] - providing no noticeable delay between the user interaction and the user experience.
+
+1. https://news.mit.edu/2014/in-the-blink-of-an-eye-0116
