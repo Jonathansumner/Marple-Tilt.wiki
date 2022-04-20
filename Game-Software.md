@@ -1,6 +1,6 @@
 # Marple-Tilt Game Software
 
-At the heart of the Marple-Tilt game, is the Raspberry Pi device which handles the running of the game. The Pi is responsible for interfacing with the gyroscope, led matrix and desktop app.
+At the heart of the Marple-Tilt game, is the Raspberry Pi device which handles the running of the game. The Pi is responsible for interfacing with the gyroscope, led matrix and desktop app. The software is written in C++ and compiled using the CMake build system. 
 
 ## Design
 The design of the game-runner system is illustrated in the following flowchart. It will have a series of states in which it moved through depending on the user input. This design will allow for straightforward extension of the system with new states and modes in future.
@@ -11,7 +11,7 @@ The design of the game-runner system is illustrated in the following flowchart. 
 
 ## The Marple Tilt Machine
 
-The software is written in C++ and compiled using the CMake build system. The main runner of the system is a polymorphic finite state machine which switches between the states described above. The current state of the FSM is stored as a pointer to an object of the relevant state class and will run the entry and exit commands to build and clear stages. The states are implemented using an abstract class called BaseState which implements the core functions of a state while the derived menu and game states define the specific functions they will have.
+The main runner of the system is a polymorphic finite state machine which switches between the states described above. The current state of the FSM is stored as a pointer to an object of the relevant state class and will run the entry and exit commands to build and clear stages. The states are implemented using an abstract class called BaseState which implements the core functions of a state while the derived menu and game states define the specific functions they will have.
 
 ## The Object Class
 
